@@ -1,3 +1,4 @@
+## '==' Operator
 ```java
    public static void main(String args[]){
       String str = "Hello World";
@@ -28,4 +29,23 @@
       System.out.println(s1 == s2);
       System.out.println(s2 == s3);
    }
+```
+
+## Convert
+```java
+int i = Integer.parseInt("15");
+String str = Integer.toString(15);
+```
+
+## Format
+```java
+%.2f
+```
+
+## MAX_VALUE
+```java
+Integer.MAX_VALUE
+Integer.MIN_VALUE
+Double.MAX_VALUE
+Double.MIN_VALUE
 ```
